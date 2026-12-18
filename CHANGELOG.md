@@ -8,7 +8,7 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
 - Initialisation du dépôt Git dédié du client Flutter.
 - Documentation : `README.md`, `docs/AUDIT_UI.md`, `docs/DESIGN_SYSTEM.md`, `docs/API_MAPPING.md`, `CONTRIBUTING.md`, `CHANGELOG.md`.
-- Workflow GitHub Actions (`flutter analyze`, `flutter test`) et modèle de Pull Request.
+- Workflow GitHub Actions (`flutter analyze`, `flutter test`) épinglé sur Flutter 3.35.7 et modèle de Pull Request.
 - Smoke tests corrigés pour l'état déconnecté et l'accueil étudiant après connexion simulée.
 
 ### Changed

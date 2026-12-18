@@ -4,7 +4,7 @@ Ce dépôt contient le client Flutter. Le backend et sa feuille de route sont da
 
 ## 1. Prérequis
 
-- Flutter stable (Dart ≥ 3.11) et un appareil/émulateur, Chrome ou Windows.
+- Flutter 3.35.7 (Dart 3.11), version de référence de la CI, et un appareil/émulateur, Chrome ou Windows.
 - Lire `docs/DESIGN_SYSTEM.md`, `docs/AUDIT_UI.md` et `docs/API_MAPPING.md` avant de toucher à l'UI.
 - Ne pas commiter de secrets, fichiers `.env`, captures temporaires, `build/`, `.dart_tool/`, `.idea/`, `*.iml` ou logs.
 

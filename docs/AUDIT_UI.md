@@ -7,6 +7,7 @@ Objectif : lister précisément ce qui fonctionne, ce qui est simulé et ce qui 
 > Légende priorités : **P0** bloquant avant branchement réel · **P1** important pour l'expérience · **P2** finition / polish.
 > Référence plan : `e-campus-api/docs/PLAN_ACTION.md` (IDs `UI-xxx`, `API-xxx`).
 > Corrections déjà appliquées au lot 0 : test widget réparé (Provider + écran de connexion), débordements horizontaux corrigés sur l'écran de connexion et l'accueil, raccourcis de cours rendus défilables horizontalement.
+> Version SDK : le prototype est validé avec Flutter 3.35.7 (Dart 3.11). Les versions stables plus récentes (≥ 3.47) déprécient `package:flutter/material.dart` au profit de `package:material_ui/material_ui.dart` ; la migration correspondante est à planifier avant de monter de version.
 
 ---
 

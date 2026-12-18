@@ -19,7 +19,7 @@ Une application de gestion scolaire qui emprunte les codes des applications soci
 
 ## Démarrage local
 
-Prérequis : Flutter stable (Dart ≥ 3.11), un émulateur/appareil ou Chrome/Windows.
+Prérequis : Flutter 3.35.7 (Dart 3.11), version validée en local et en CI, avec un émulateur/appareil ou Chrome/Windows.
 
 ```shell
 flutter pub get
