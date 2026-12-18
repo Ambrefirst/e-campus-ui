@@ -1,0 +1,35 @@
+{
+    "name": "e_campus_ui",
+    "short_name": "e_campus_ui",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "eCampus est une application mobile développée avec Flutter visant à faciliter la vie étudiante en centralisant les services du campus au sein d’une interface moderne, intuitive et accessible. Elle permet aux étudiants d’échanger, de consulter les informations du campus, de participer aux activités universitaires et d’accéder rapidement aux différentes fonctionnalités essentielles à leur quotidien académique.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
